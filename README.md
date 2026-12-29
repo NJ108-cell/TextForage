@@ -1,24 +1,43 @@
-<div align="center">
+# TextForge
 
-# ✦ TextForge
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/TextForage?style=flat-square)](https://github.com/NJ108-cell/TextForage/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/TextForage?style=flat-square&branch=main)](https://github.com/NJ108-cell/TextForage/commits/main) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/TextForage?style=flat-square)](https://github.com/NJ108-cell/TextForage)
 
-### Futuristic AI Writing Cleanup Suite for rewriting, paraphrasing, AI-pattern reduction, and text refinement.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/TextForage) · [Issues](https://github.com/NJ108-cell/TextForage/issues) · [Commits](https://github.com/NJ108-cell/TextForage/commits/main) · [Releases](https://github.com/NJ108-cell/TextForage/releases) · [Live project](https://surl.li/zropsz)
 
-**[Live Link](https://surl.li/zropsz)**
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-![Static App](https://img.shields.io/badge/Static%20App-Single%20HTML-0f172a?style=for-the-badge)
-![Vanilla JS](https://img.shields.io/badge/Vanilla-JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=000)
-![Responsive](https://img.shields.io/badge/UI-Responsive-7c3aed?style=for-the-badge)
-![Dark UI](https://img.shields.io/badge/Theme-Futuristic%20Dark-111827?style=for-the-badge)
-![Deploy Anywhere](https://img.shields.io/badge/Deploy-Static%20Hosting-14b8a6?style=for-the-badge)
+## Overview
 
-<br/>
+TextForge is a writing interface for rewriting, paraphrasing, and reviewing text.  
+Its documented modules include plagiarism-oriented rewriting, AI-pattern reduction, and AI-content scoring.  
+The repository README describes the available tools and launch workflow.  
 
-<img src="https://skillicons.dev/icons?i=html,css,js,vercel,netlify,github,vscode" alt="Tech stack icons" />
+## Features
 
-</div>
+- Rewrite and paraphrase text in multiple modes.
+- Review text with an AI-content scoring interface.
+- Navigate separate writing and analysis tools.
 
----
+## Technology stack
+
+- **Languages / implementation:** HTML.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the browser launch and deployment instructions in the detailed documentation below.
+
+## Usage
+
+Open the writing tools and follow the workflow described in the detailed documentation.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## ✨ Overview
 
