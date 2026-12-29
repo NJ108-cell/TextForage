@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/TextForage) · [Issues](https://github.com/NJ108-cell/TextForage/issues) · [Commits](https://github.com/NJ108-cell/TextForage/commits/main) · [Releases](https://github.com/NJ108-cell/TextForage/releases) · [Live project](https://surl.li/zropsz)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>TEXTFORGE / WRITING TOOLCHAIN</strong><br>Four focused modes for originality, natural phrasing, rewording, and text-signal review.</td></tr><tr><td><code>REWRITE</code> &nbsp; <code>REFINE</code> &nbsp; <code>PARAPHRASE</code> &nbsp; <code>CHECK</code></td></tr></table>
+
+<details><summary>Open the writing-workbench index</summary>
+
+[Core modules](#core-modules) · [Features](#features) · [Architecture](#architecture)
+
+</details>
+
 
 ## Overview
 
@@ -58,21 +65,21 @@ Built as a **single-file web app**, TextForge removes setup friction completely.
 
 ---
 
-## 🌌 Features
+##  Features
 
-- 🚀 Single HTML file architecture.
-- 🎛️ Tool-specific option chips for tone, length, and style control.
-- 📊 Live word count and quality stats.
-- 📋 One-click copy action for output.
-- 🌑 Futuristic dark industrial UI with accent-driven styling.
-- 📱 Responsive layout for mobile and desktop.
-- 🧠 Multi-tool workflow in one screen.
-- ⚙️ Zero install and zero build friction.
-- 🌐 Deployable on any static host.
+-  Single HTML file architecture.
+-  Tool-specific option chips for tone, length, and style control.
+-  Live word count and quality stats.
+-  One-click copy action for output.
+-  Futuristic dark industrial UI with accent-driven styling.
+-  Responsive layout for mobile and desktop.
+-  Multi-tool workflow in one screen.
+- ⚙ Zero install and zero build friction.
+-  Deployable on any static host.
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -89,7 +96,7 @@ Built as a **single-file web app**, TextForge removes setup friction completely.
 
 ---
 
-## 🧱 Architecture
+##  Architecture
 
 ```mermaid
 flowchart LR
@@ -110,7 +117,7 @@ flowchart LR
 
 ---
 
-## 🎯 Why It Stands Out
+##  Why It Stands Out
 
 **TextForge** is designed for speed, portability, and a futuristic writing workflow. Instead of splitting features across multiple tools, it centralizes rewriting, cleanup, and analysis into one minimal but powerful interface.
 
@@ -123,7 +130,7 @@ Its single-file structure also makes it ideal for:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 
@@ -148,7 +155,7 @@ No server is required. Open the file directly in any modern browser.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```bash
 textforge/
@@ -159,7 +166,7 @@ textforge/
 
 ---
 
-## ⚙️ How It Works
+## ⚙ How It Works
 
 Each module follows a focused transformation or evaluation flow:
 
@@ -170,7 +177,7 @@ Each module follows a focused transformation or evaluation flow:
 
 ---
 
-## 📦 Deployment
+##  Deployment
 
 Because **TextForge** is a static application, it can be deployed almost anywhere.
 
@@ -179,7 +186,7 @@ Because **TextForge** is a static application, it can be deployed almost anywher
 
 ---
 
-## 🔮 Roadmap
+##  Roadmap
 
 - [ ] Grammar Fixer
 - [ ] Tone Changer
@@ -190,7 +197,7 @@ Because **TextForge** is a static application, it can be deployed almost anywher
 
 ---
 
-## 🤝 Contribution
+##  Contribution
 
 Contributions are welcome for UI polish, prompt design improvement, performance tuning, and feature expansion.
 
@@ -202,7 +209,7 @@ git push origin feature/futuristic-upgrade
 
 ---
 
-## 📬 Access
+##  Access
 
 - **Live App:** **[https://surl.li/zropsz](https://surl.li/zropsz)**
 
